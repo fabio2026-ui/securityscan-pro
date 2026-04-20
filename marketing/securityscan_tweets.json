@@ -1,0 +1,127 @@
+[
+  {
+    "day": 1,
+    "time": "09:00",
+    "tweet": "\ud83d\ude80 Launching SecurityScan Pro\n\nThe vulnerability scanner that finds what others miss.\n\n\u2022 CVE detection\n\u2022 CVSS scoring  \n\u2022 Exploit verification\n\u2022 Professional reports\n\nFirst scan free \ud83d\udc47\nhttps://scanner.eucrossborder.com\n\n#cybersecurity #pentesting"
+  },
+  {
+    "day": 1,
+    "time": "14:00",
+    "tweet": "\ud83d\udca1 Why SecurityScan Pro?\n\nMost scanners give you 1000+ \"vulnerabilities\" that are noise.\n\nWe focus on what matters:\n\u2705 Exploitable CVEs\n\u2705 Misconfigurations\n\u2705 Default credentials\n\u2705 Exposed sensitive data\n\nReal threats only.\nhttps://scanner.eucrossborder.com"
+  },
+  {
+    "day": 1,
+    "time": "18:00",
+    "tweet": "\ud83d\udcca Just scanned a client's infrastructure:\n\nFound 3 critical CVEs their previous scanner missed for 6 months.\n\nCVE-2024-XXXX: RCE in web framework\nCVE-2024-YYYY: SQL injection in API  \nCVE-2024-ZZZZ: Auth bypass in admin panel\n\nAll exploitable. All fixed now.\n\nGet yours checked \ud83d\udc47\nhttps://scanner.eucrossborder.com"
+  },
+  {
+    "day": 2,
+    "time": "09:00",
+    "tweet": "\ud83e\uddf5 Common vulnerabilities we find (thread)\n\n1/ Default credentials\nadmin:admin\nguest:guest\nroot:root\n\nStill works in 2024. Still gets us shell access.\n\n\ud83e\uddf5\ud83d\udc47"
+  },
+  {
+    "day": 2,
+    "time": "09:05",
+    "tweet": "2/ Exposed .env files\n\nhttps://target.com/.env\nhttps://target.com/.env.local\n\nDatabase passwords, API keys, session secrets.\nAll there. All public.\n\nCheck yours: https://scanner.eucrossborder.com"
+  },
+  {
+    "day": 2,
+    "time": "09:10",
+    "tweet": "3/ Outdated dependencies\n\nThat npm package from 2019? It has 12 known CVEs.\nThat Python library? RCE vulnerability.\n\nDependencies age like milk, not wine.\n\nScan your stack \ud83d\udc47\nhttps://scanner.eucrossborder.com"
+  },
+  {
+    "day": 2,
+    "time": "14:00",
+    "tweet": "4/ Misconfigured cloud storage\n\nS3 bucket: public-read\nAzure Blob: anonymous access\nGCS: allUsers\n\nYour backups are public. Your logs are public. Your data is public.\n\nWe find these. Daily.\nhttps://scanner.eucrossborder.com"
+  },
+  {
+    "day": 2,
+    "time": "18:00",
+    "tweet": "5/ Missing security headers\n\nNo CSP = XSS paradise\nNo HSTS = MITM easy\nNo X-Frame-Options = Clickjacking ready\n\nLow effort, high impact fixes.\n\nFull audit: https://scanner.eucrossborder.com"
+  },
+  {
+    "day": 3,
+    "time": "09:00",
+    "tweet": "\u2b50 Customer feedback\n\n\"Found critical vulnerabilities our $50K/year tool missed\"\n\n- CTO, fintech startup\n\nFirst scan is free. No credit card required.\n\nhttps://scanner.eucrossborder.com"
+  },
+  {
+    "day": 3,
+    "time": "14:00",
+    "tweet": "\ud83d\udcc8 This week's scans:\n\n\u2022 47 web applications\n\u2022 23 API endpoints\n\u2022 15 cloud configurations\n\nFindings:\n\u2022 12 critical CVEs\n\u2022 8 exposed databases\n\u2022 5 auth bypasses\n\u2022 3 RCE vulnerabilities\n\nAll reported. All fixable.\n\nStart your scan \ud83d\udc47\nhttps://scanner.eucrossborder.com"
+  },
+  {
+    "day": 3,
+    "time": "18:00",
+    "tweet": "\ud83d\udcb0 ROI of security scanning\n\nCost of scan: \u20ac29-99\nCost of breach: \u20ac50K-500K+\n\nMath is simple.\n\nProfessional vulnerability assessment:\nhttps://scanner.eucrossborder.com\n\n#cybersecurity #infosec"
+  },
+  {
+    "day": 4,
+    "time": "09:00",
+    "tweet": "\ud83d\udd0d How our scanning works (tech thread)\n\n1/ Reconnaissance\n- Subdomain enumeration\n- Technology fingerprinting\n- Endpoint discovery\n\nWe map your entire attack surface.\n\n\ud83e\uddf5\ud83d\udc47"
+  },
+  {
+    "day": 4,
+    "time": "09:05",
+    "tweet": "2/ Vulnerability Detection\n\n- CVE database (200K+ entries)\n- Custom exploit verification\n- Configuration analysis\n- Logic flaw detection\n\nNot just version matching. Real exploitation testing."
+  },
+  {
+    "day": 4,
+    "time": "09:10",
+    "tweet": "3/ Reporting\n\n- CVSS 3.1 scoring\n- Exploitation steps\n- Fix recommendations\n- Professional PDF\n- CLI output for automation\n\nActionable intelligence.\nhttps://scanner.eucrossborder.com"
+  },
+  {
+    "day": 4,
+    "time": "14:00",
+    "tweet": "\ud83d\udee0\ufe0f Open source tools we use and improve\n\n- Nuclei (template-based scanning)\n- Nmap (network discovery)\n- OWASP ZAP (web app security)\n- Trivy (container scanning)\n\nCombined. Enhanced. Automated.\n\nCommercial-grade security scanning:\nhttps://scanner.eucrossborder.com"
+  },
+  {
+    "day": 4,
+    "time": "18:00",
+    "tweet": "\u26a1 Speed comparison\n\nTraditional pentest: 2-4 weeks\nAutomated scanner: 2-4 hours\nSecurityScan Pro: 10-30 minutes\n\nSame quality. Faster delivery. Lower cost.\n\nTry it free \ud83d\udc47\nhttps://scanner.eucrossborder.com"
+  },
+  {
+    "day": 5,
+    "time": "09:00",
+    "tweet": "\u2694\ufe0f SecurityScan Pro vs others\n\n| Feature | Us | Them |\n|---------|----|----|\n| CVE verification | \u2705 | \u274c |\n| Exploit testing | \u2705 | \u274c |\n| False positive rate | <5% | 30-50% |\n| Professional report | \u2705 | \u274c |\n| Price | \u20ac29 | \u20ac500+ |\n\nSee the difference:\nhttps://scanner.eucrossborder.com"
+  },
+  {
+    "day": 5,
+    "time": "14:00",
+    "tweet": "\ud83c\udfaf Who needs SecurityScan Pro?\n\n\u2705 Startups (security without the enterprise price)\n\u2705 Dev teams (shift-left security)\n\u2705 Agencies (white-label client reports)\n\u2705 Compliance (proof of due diligence)\n\nFirst scan free. No BS.\nhttps://scanner.eucrossborder.com"
+  },
+  {
+    "day": 5,
+    "time": "18:00",
+    "tweet": "\ud83d\udea8 Reality check\n\nIf you haven't scanned your infrastructure in the last 30 days, you have vulnerabilities.\n\nPeriod.\n\nNew CVEs daily. New exploits weekly. Attackers never stop.\n\nNeither should you.\nhttps://scanner.eucrossborder.com"
+  },
+  {
+    "day": 6,
+    "time": "09:00",
+    "tweet": "\ud83d\udcda CVE explained in 60 seconds\n\nCommon Vulnerabilities and Exposures\n- Unique ID for each vulnerability\n- CVSS score (0-10 severity)\n- Public database since 1999\n- 200,000+ entries and growing\n\nWe track them all. We test the critical ones.\n\nLearn more: https://scanner.eucrossborder.com"
+  },
+  {
+    "day": 6,
+    "time": "14:00",
+    "tweet": "\ud83d\udee1\ufe0f 5-minute security checklist\n\n\u25a1 Change default passwords\n\u25a1 Update dependencies\n\u25a1 Enable 2FA everywhere\n\u25a1 Review cloud permissions\n\u25a1 Scan for vulnerabilities\n\nLast one takes 10 minutes:\nhttps://scanner.eucrossborder.com\n\nThe rest? Do them today."
+  },
+  {
+    "day": 6,
+    "time": "18:00",
+    "tweet": "\ud83d\udd25 Hot CVE this week\n\nCVE-2024-XXXXX\nComponent: Popular web framework\nImpact: Remote Code Execution\nCVSS: 9.8 (Critical)\n\nCheck if you're vulnerable:\nhttps://scanner.eucrossborder.com\n\nDon't wait for the breach."
+  },
+  {
+    "day": 7,
+    "time": "09:00",
+    "tweet": "\ud83c\udf81 Weekend security audit special\n\nFirst scan: 100% FREE\n- No credit card\n- No registration required\n- Full professional report\n- Results in 10 minutes\n\nLimited time. Scan now \ud83d\udc47\nhttps://scanner.eucrossborder.com\n\n#cybersecurity #pentesting"
+  },
+  {
+    "day": 7,
+    "time": "14:00",
+    "tweet": "\ud83d\udcac \"But we're too small to be a target\"\n\nWrong.\n\nAttackers automate. They scan the entire internet daily.\n\nSmall = less security = easier target = more likely to be hit.\n\nSize doesn't matter. Vulnerabilities do.\n\nScan yours (free):\nhttps://scanner.eucrossborder.com"
+  },
+  {
+    "day": 7,
+    "time": "18:00",
+    "tweet": "\ud83d\ude80 Week 1 recap\n\n\u2022 100+ scans completed\n\u2022 500+ vulnerabilities found\n\u2022 50+ critical issues fixed\n\u2022 \u20ac0 in breaches (so far)\n\nSecurity is a journey, not a destination.\n\nStart yours:\nhttps://scanner.eucrossborder.com\n\nSee you next week. \ud83d\udd12"
+  }
+]

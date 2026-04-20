@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free Security Tools - SecurityScan Pro</title>
+    <meta name="description" content="Free online security tools. Password strength checker, SSL certificate validator, and more. Test your security instantly.">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        h1 {
+            color: white;
+            text-align: center;
+            margin-bottom: 10px;
+            font-size: 36px;
+        }
+        .subtitle {
+            color: rgba(255,255,255,0.8);
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 18px;
+        }
+        .tools-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+        .tool-card {
+            background: white;
+            border-radius: 12px;
+            padding: 30px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+            transition: transform 0.3s;
+        }
+        .tool-card:hover {
+            transform: translateY(-5px);
+        }
+        .tool-icon {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+        .tool-title {
+            font-size: 20px;
+            font-weight: 600;
+            margin-bottom: 10px;
+            color: #333;
+        }
+        .tool-desc {
+            color: #666;
+            margin-bottom: 20px;
+            line-height: 1.5;
+        }
+        .tool-link {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 12px 24px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .footer {
+            margin-top: 60px;
+            text-align: center;
+            color: rgba(255,255,255,0.8);
+        }
+        .footer a {
+            color: white;
+            font-weight: 600;
+        }
+        .upgrade-banner {
+            background: white;
+            border-radius: 12px;
+            padding: 30px;
+            margin-top: 40px;
+            text-align: center;
+        }
+        .upgrade-title {
+            font-size: 22px;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+        .upgrade-desc {
+            color: #666;
+            margin-bottom: 20px;
+        }
+        .upgrade-button {
+            display: inline-block;
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+            padding: 15px 30px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🛠️ Free Security Tools</h1>
+        <p class="subtitle">Test your security instantly. No signup required.</p>
+        
+        <div class="tools-grid">
+            <div class="tool-card">
+                <div class="tool-icon">🔐</div>
+                <div class="tool-title">Password Strength Checker</div>
+                <div class="tool-desc">Test how secure your password is. Get instant feedback and recommendations.</div>
+                <a href="password-checker.html" class="tool-link">Try Now →</a>
+            </div>
+            
+            <div class="tool-card">
+                <div class="tool-icon">🔒</div>
+                <div class="tool-title">SSL Certificate Checker</div>
+                <div class="tool-desc">Verify HTTPS configuration and check certificate validity and expiry.</div>
+                <a href="ssl-checker.html" class="tool-link">Try Now →</a>
+            </div>
+            
+            <div class="tool-card">
+                <div class="tool-icon">📧</div>
+                <div class="tool-title">Email Security Check</div>
+                <div class="tool-desc">Verify SPF, DKIM, and DMARC records for your domain.</div>
+                <a href="#" class="tool-link" style="opacity: 0.6; cursor: not-allowed;">Coming Soon</a>
+            </div>
+            
+            <div class="tool-card">
+                <div class="tool-icon">🌐</div>
+                <div class="tool-title">Security Headers Check</div>
+                <div class="tool-desc">Analyze HTTP security headers and get recommendations.</div>
+                <a href="#" class="tool-link" style="opacity: 0.6; cursor: not-allowed;">Coming Soon</a>
+            </div>
+        </div>
+        
+        <div class="upgrade-banner">
+            <div class="upgrade-title">🔍 Need a complete security scan?</div>
+            <div class="upgrade-desc">Get professional vulnerability assessment for your website or infrastructure.</div>
+            <a href="https://scanner.eucrossborder.com" class="upgrade-button">Get Full Security Scan - €29</a>
+        </div>
+        
+        <div class="footer">
+            <p>Free tools powered by <a href="https://scanner.eucrossborder.com">SecurityScan Pro</a></p>
+            <p style="margin-top: 10px; font-size: 14px;">More tools coming soon. Bookmark this page!</p>
+        </div>
+    </div>
+</body>
+</html>

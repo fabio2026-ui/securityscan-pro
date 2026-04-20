@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SecurityScan Pro - 产品发布</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; max-width: 800px; margin: 0 auto; padding: 40px 20px; background: #0f172a; color: #e2e8f0; }
+        h1 { color: #38bdf8; font-size: 2.5em; margin-bottom: 10px; }
+        .tagline { color: #94a3b8; font-size: 1.2em; margin-bottom: 30px; }
+        .cta { background: linear-gradient(135deg, #38bdf8, #818cf8); padding: 20px 40px; border-radius: 12px; text-align: center; margin: 30px 0; }
+        .cta a { color: white; text-decoration: none; font-size: 1.3em; font-weight: bold; }
+        .section { background: #1e293b; padding: 25px; border-radius: 12px; margin: 20px 0; }
+        .section h2 { color: #38bdf8; margin-top: 0; }
+        .price { display: inline-block; background: #059669; padding: 5px 15px; border-radius: 20px; font-size: 0.9em; margin: 5px; }
+        .free { background: #7c3aed; }
+        code { background: #334155; padding: 2px 8px; border-radius: 4px; font-family: monospace; }
+        .share { background: #1e293b; padding: 20px; border-radius: 12px; margin: 20px 0; }
+        .share h3 { color: #38bdf8; margin-top: 0; }
+        .share textarea { width: 100%; min-height: 100px; background: #0f172a; border: 1px solid #334155; color: #e2e8f0; padding: 10px; border-radius: 8px; font-family: monospace; }
+        .copy-btn { background: #38bdf8; color: #0f172a; border: none; padding: 10px 20px; border-radius: 8px; cursor: pointer; margin-top: 10px; }
+        .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 15px; margin: 20px 0; }
+        .stat { background: #1e293b; padding: 20px; border-radius: 12px; text-align: center; }
+        .stat-number { font-size: 2em; font-weight: bold; color: #38bdf8; }
+        .stat-label { color: #94a3b8; }
+    </style>
+</head>
+<body>
+    <h1>🛡️ SecurityScan Pro</h1>
+    <p class="tagline">AI驱动的代码安全扫描器 — 30秒出结果</p>
+    
+    <div class="cta">
+        <a href="https://scanner.eucrossborder.com" target="_blank">🚀 立即试用 (免费)</a>
+    </div>
+
+    <div class="stats">
+        <div class="stat">
+            <div class="stat-number">30s</div>
+            <div class="stat-label">扫描时间</div>
+        </div>
+        <div class="stat">
+            <div class="stat-number">20+</div>
+            <div class="stat-label">漏洞类型</div>
+        </div>
+        <div class="stat">
+            <div class="stat-number">85%</div>
+            <div class="stat-label">检出率</div>
+        </div>
+        <div class="stat">
+            <div class="stat-number">€29</div>
+            <div class="stat-label">起/月</div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>💰 定价方案</h2>
+        <span class="price free">Free - 个人/开源项目无限扫描</span>
+        <span class="price">Starter €29/月 - 团队协作</span>
+        <span class="price">Pro €99/月 - API + SSO</span>
+    </div>
+
+    <div class="section">
+        <h2>✨ 核心功能</h2>
+        <ul>
+            <li>🤖 AI驱动的漏洞检测</li>
+            <li>📊 CVSS评分和严重等级</li>
+            <li>📄 PDF安全报告（符合审计要求）</li>
+            <li>⚡ 平均30秒完成扫描</li>
+            <li>🔍 支持20+种常见漏洞类型</li>
+        </ul>
+    </div>
+
+    <div class="share">
+        <h3>📱 一键分享</h3>
+        <p><strong>Twitter/X:</strong></p>
+        <textarea id="twitter">刚上线了我的安全扫描器 🚀
+
+✅ 免费给个人项目
+✅ €29/月团队版  
+✅ 30秒出结果
+✅ PDF报告
+
+试玩：https://scanner.eucrossborder.com
+
+#Cybersecurity #DevSecOps</textarea>
+        <button class="copy-btn" onclick="copyText('twitter')">复制</button>
+        <br><br>
+        
+        <p><strong>LinkedIn:</strong></p>
+        <textarea id="linkedin">**我做了个免费的安全扫描器**
+
+做咨询时经常见到：
+- 小团队用不起$500/月的安全工具
+- 或者配置太麻烦干脆不用
+
+所以我做了 SecurityScan Pro：
+
+🔹 免费版：个人项目无限扫描
+🔹 Pro版：€29/月，团队功能
+
+试试：https://scanner.eucrossborder.com
+
+欢迎反馈！</textarea>
+        <button class="copy-btn" onclick="copyText('linkedin')">复制</button>
+    </div>
+
+    <div class="section">
+        <h2>🎯 目标客户</h2>
+        <ul>
+            <li>独立开发者 & 开源项目维护者</li>
+            <li>初创公司技术团队</li>
+            <li>需要安全合规的中小企业</li>
+            <li>技术咨询公司</li>
+        </ul>
+    </div>
+
+    <script>
+        function copyText(id) {
+            const el = document.getElementById(id);
+            el.select();
+            document.execCommand('copy');
+            alert('已复制！');
+        }
+    </script>
+</body>
+</html>

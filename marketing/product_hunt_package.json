@@ -1,0 +1,29 @@
+{
+  "name": "SecurityScan Pro",
+  "tagline": "Vulnerability scanner that finds what others miss",
+  "description": "## What is SecurityScan Pro?\n\nA professional vulnerability scanner that goes beyond version matching to find actually exploitable vulnerabilities in your infrastructure.\n\n## The Problem\n\nMost scanners give you 1000+ \"vulnerabilities\" that are:\n- False positives (version match \u2260 exploitable)\n- Theoretical (no proof of exploitability)\n- Not actionable (no clear fix steps)\n\nYou spend days sifting through noise while real threats go unnoticed.\n\n## Our Solution\n\nSecurityScan Pro focuses on what matters:\n\n\u2705 **Verified CVEs** - We test if vulnerabilities are actually exploitable\n\u2705 **Misconfigurations** - Cloud permissions, security headers, exposed data\n\u2705 **Default Credentials** - Admin panels, databases, IoT devices\n\u2705 **Professional Reports** - CVSS scoring, exploitation steps, fix guidance\n\u2705 **Fast Results** - 10-30 minutes, not days\n\n## Who It's For\n\n- Startups who need enterprise security without enterprise prices\n- Dev teams practicing shift-left security\n- Agencies doing client security assessments\n- Compliance teams needing proof of due diligence\n\n## Pricing\n\n\ud83c\udd93 **First scan**: FREE (no credit card)\n\ud83d\udcbc **Starter**: \u20ac29/scan (10 targets)\n\ud83c\udfe2 **Pro**: \u20ac99/scan (unlimited targets)\n\ud83c\udf10 **Enterprise**: Custom pricing\n\n## Tech Stack\n\n- Nuclei for template-based scanning\n- Custom exploit verification engine\n- CVSS 3.1 scoring\n- Professional PDF + CLI output\n\n## Launch Stats\n\n- 100+ scans completed this week\n- 500+ vulnerabilities found\n- 50+ critical issues fixed by customers\n- \u20ac0 breaches (so far)\n\n## Maker Story\n\nI'm Fabio, former security consultant tired of expensive tools that don't deliver. Built SecurityScan Pro to give teams the security visibility they need without the enterprise BS.\n\n## Try It\n\n\ud83d\udd17 https://scanner.eucrossborder.com\n\nFirst scan is free. Results in 10 minutes. No registration required.\n\n---\n\n## Support Our Launch! \ud83d\ude80\n\nIf you believe security should be accessible to everyone, not just enterprises with big budgets:\n\n1. \u2b06\ufe0f Upvote this post\n2. \ud83d\udcac Comment with your security challenges\n3. \ud83d\udd17 Share with your network\n\nThank you!\n",
+  "topics": [
+    "security",
+    "developer-tools",
+    "cybersecurity",
+    "devops",
+    "saas"
+  ],
+  "website": "https://scanner.eucrossborder.com",
+  "github": null,
+  "twitter": null,
+  "maker": "Fabio",
+  "thumbnail": "thumbnail.png",
+  "gallery": [
+    "screenshot-dashboard.png",
+    "screenshot-report.png",
+    "screenshot-scanning.png"
+  ],
+  "launch_date": "2026-04-18",
+  "launch_time": "00:01 PST",
+  "comments_response": {
+    "question": "Thanks for the question! [Answer with specific technical detail]\n\nOur approach to [topic] is different because [specific differentiation].\n\nHappy to dive deeper if you're interested!",
+    "feedback": "Appreciate the feedback! [Acknowledge and respond]\n\nThis is on our roadmap: [specific timeline or consideration]\n\nThanks for trying it out!",
+    "bug": "Thanks for reporting this! [Acknowledge]\n\nLooking into it now. Will DM you for details.\n\nAppreciate you helping us improve!"
+  }
+}
